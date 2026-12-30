@@ -136,5 +136,28 @@
       "Azure Automation"
     ],
     "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/property-portfolio-dms/README.md"
+  },
+  {
+    "id": "ma-integration",
+    "title": "M&A IT strategy and equipment integration",
+    "group": "Architecture",
+    "status": "Professional experience",
+    "tone": "checked",
+    "kpi": "5 acquisitions supported",
+    "context": "Acquisition transitions need coordinated workplace technology, asset moves, and business readiness.",
+    "delivery": "Supported acquisition integration, IT inventory and lifecycle planning, equipment staging and deployment, contractor and vendor resource coordination, and enterprise workplace transition planning.",
+    "value": "Asset accountability and controlled change. Includes an illustrative strategy-to-handoff playbook; no unverified savings or cutover totals claimed.",
+    "steps": [
+      "Discover",
+      "Inventory / move",
+      "Stage / pilot",
+      "Transition / handoff"
+    ],
+    "stack": [
+      "M&A IT strategy",
+      "Endpoint staging",
+      "IT logistics"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/ma-it-integration/README.md"
   }
 ]
