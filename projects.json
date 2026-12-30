@@ -1,0 +1,140 @@
+[
+  {
+    "id": "workflow",
+    "title": "Specialist service request automation",
+    "group": "Business apps",
+    "status": "Live core workflow",
+    "tone": "live",
+    "kpi": "3 lifecycle events",
+    "context": "Requests and handoffs were scattered across manual processes.",
+    "delivery": "Designed and built structured Power Apps intake backed by SharePoint, with Power Automate handling submission, assignment and completion. Tested recipient handling, multi-select data and visibility.",
+    "value": "Clearer ownership and request status; fewer manual status checks. No quantified time savings claimed.",
+    "steps": [
+      "Request intake",
+      "Shared queue",
+      "Assign / complete",
+      "Notify"
+    ],
+    "stack": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/power-platform/tax-service-intake/README.md"
+  },
+  {
+    "id": "powerapps",
+    "title": "Legacy engagement-letter modernization",
+    "group": "Business apps",
+    "status": "Original form live",
+    "tone": "live",
+    "kpi": "53+ fields",
+    "context": "A legacy InfoPath workflow needed a supportable, structured replacement.",
+    "delivery": "Built and modernized a Power Apps form with conditional business rules, required-field checks, SharePoint integration and automated notifications. Later enhancements were separately tracked.",
+    "value": "Structured intake and accountable handoffs; original form in use.",
+    "steps": [
+      "Legacy form",
+      "Power Apps",
+      "Validated data",
+      "Workflow"
+    ],
+    "stack": [
+      "Canvas apps",
+      "Power Fx",
+      "SharePoint"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/power-platform/audit-engagement-letter/README.md"
+  },
+  {
+    "id": "copilot",
+    "title": "Copilot Studio service desk",
+    "group": "AI & automation",
+    "status": "Production ticket verified",
+    "tone": "live",
+    "kpi": "Verified ticket",
+    "context": "First-line support needed grounded answers and reliable escalation.",
+    "delivery": "Architected and deployed an agent grounded in approved SharePoint content. Integrated confirmed user escalation via Power Automate into ManageEngine ServiceDesk.",
+    "value": "Received structured ticket context in production, with a human escalation path. Adoption and deflection are not quantified.",
+    "steps": [
+      "User question",
+      "Approved knowledge",
+      "Confirm action",
+      "Create ticket"
+    ],
+    "stack": [
+      "Copilot Studio",
+      "Power Automate",
+      "APIs"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/README.md#production-tier-1-help-desk-copilot"
+  },
+  {
+    "id": "governance",
+    "title": "Automation platform ownership",
+    "group": "Governance",
+    "status": "Scoped review verified",
+    "tone": "checked",
+    "kpi": "27 of 28",
+    "context": "Flows depending on individual accounts created continuity risks.",
+    "delivery": "Reviewed an estate of about 162 flows; audited 28 targeted workflows for stable service-account edit access. Added and verified 25; two already had access, one stayed under review.",
+    "value": "27/28 targeted workflows had verified edit access. This is not a transfer of all connections or an estate-wide migration.",
+    "steps": [
+      "Inventory",
+      "Audit ownership",
+      "Add access",
+      "Verify"
+    ],
+    "stack": [
+      "Power Platform",
+      "ALM",
+      "Governance"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/power-platform/platform-ownership.md"
+  },
+  {
+    "id": "analytics",
+    "title": "Automation impact dashboard",
+    "group": "Governance",
+    "status": "Synthetic demonstration",
+    "tone": "demo",
+    "kpi": "Illustrative KPIs",
+    "context": "Leaders need to prioritize opportunities and measure outcomes.",
+    "delivery": "Created an illustrative Power BI-style dashboard, metric dataset, DAX build guide and repeatable dashboard generator.",
+    "value": "Demonstrates cycle time, manual effort, exceptions and value prioritization; all sample data are synthetic, not employer results.",
+    "steps": [
+      "Sample data",
+      "Model / DAX",
+      "Report",
+      "Prioritize"
+    ],
+    "stack": [
+      "Power BI",
+      "Power Query",
+      "DAX"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/automation-enablement/README.md#featured-dashboard-automation-business-impact"
+  },
+  {
+    "id": "migration",
+    "title": "Governed SharePoint DMS migration",
+    "group": "Architecture",
+    "status": "Bounded pilot verified",
+    "tone": "checked",
+    "kpi": "1,305 files",
+    "context": "A legacy document estate needed mapped destinations and repeatable migration validation.",
+    "delivery": "Designed and operated provisioning, readiness, mapping and migration methods using PowerShell and SharePoint. Reconciled a 1,305-file pilot; tracked metadata and historical identity exceptions.",
+    "value": "Pilot source and target counts matched; 22 historical user-field occurrences unresolved. Broader migration is separate.",
+    "steps": [
+      "Map source",
+      "Check readiness",
+      "Migrate",
+      "Reconcile"
+    ],
+    "stack": [
+      "SharePoint",
+      "PowerShell",
+      "Azure Automation"
+    ],
+    "link": "https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/property-portfolio-dms/README.md"
+  }
+]
